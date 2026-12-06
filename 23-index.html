@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إتقان للمحترفين — خدمات معتمدة وتأهيل ينتهي بالتشغيل</title>
+<meta name="description" content="إتقان للمحترفين: منصة تجمع فنيين ومبرمجين ومحاسبين معتمدين بعد فحص هوية واختبار مهارة، مع مسارات تدريب عملية تنتهي بالتشغيل.">
+<meta name="theme-color" content="#0b1020">
+<link rel="canonical" href="https://abdullaalwahap-boop.github.io/itqan-pro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إتقان للمحترفين | Itqan Pro">
+<meta property="og:title" content="إتقان للمحترفين — خدمات معتمدة وتأهيل ينتهي بالتشغيل">
+<meta property="og:description" content="اطلب خدمة منزلية أو تقنية أو محاسبية من محترف مفحوص، أو ابدأ مسار تدريب عملي ينتهي بالتشغيل.">
+<meta property="og:image" content="assets/img/og-cover.jpg">
+<meta property="og:url" content="https://abdullaalwahap-boop.github.io/itqan-pro/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "إتقان للمحترفين",
+  "alternateName": "Itqan Pro",
+  "description": "منصة خدمات معتمدة وتأهيل مهني ينتهي بالتشغيل: صيانة منزلية، برمجة وتقنية، ومحاسبة.",
+  "areaServed": "EG",
+  "knowsLanguage": ["ar", "en"],
+  "url": "https://abdullaalwahap-boop.github.io/itqan-pro/"
+}
+</script>
+</head>
+<body class="bg-white text-ink antialiased">
+
+<a href="#home" class="skip-link" data-i18n="skipToContent">تخطَّ إلى المحتوى</a>
+
+<!-- ============ Header ============ -->
+<header id="site-header" class="site-header">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex h-16 items-center justify-between gap-4 lg:h-20">
+      <a href="#home" class="flex items-center gap-3 rounded-xl focus-ring">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5">
+            <path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1z"/>
+          </svg>
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="text-[15px] font-extrabold tracking-tight text-ink sm:text-base" data-i18n="brandName">إتقان للمحترفين</span>
+          <span class="text-[11px] font-semibold text-ink-400" data-i18n="brandTag">خدمات معتمدة • تأهيل وتشغيل</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
+        <a href="#services" class="nav-link" data-i18n="navServices">الخدمات</a>
+        <a href="#how" class="nav-link" data-i18n="navHow">كيف نعمل</a>
+        <a href="#training" class="nav-link" data-i18n="navTraining">التدريب والتأهيل</a>
+        <a href="#join" class="nav-link" data-i18n="navJoin">انضم كمحترف</a>
+        <a href="#dashboard" class="nav-link" data-i18n="navDashboard">لوحة المتابعة</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" id="lang-toggle" class="btn-ghost" aria-label="Switch language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3.2 2.8 14.8 0 18-2.8-3.2-2.8-14.8 0-18z"/>
+          </svg>
+          <span id="lang-label">EN</span>
+        </button>
+        <a href="#request" class="btn-primary hidden sm:inline-flex">
+          <span data-i18n="ctaOrder">اطلب خدمة</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button type="button" id="menu-toggle" class="btn-ghost lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-5 w-5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav lg:hidden" hidden>
+      <a href="#services" class="mobile-link" data-i18n="navServices">الخدمات</a>
+      <a href="#how" class="mobile-link" data-i18n="navHow">كيف نعمل</a>
+      <a href="#training" class="mobile-link" data-i18n="navTraining">التدريب والتأهيل</a>
+      <a href="#join" class="mobile-link" data-i18n="navJoin">انضم كمحترف</a>
+      <a href="#dashboard" class="mobile-link" data-i18n="navDashboard">لوحة المتابعة</a>
+      <a href="#request" class="btn-primary mt-2 w-full justify-center" data-i18n="ctaOrder">اطلب خدمة</a>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<!-- ============ Hero ============ -->
+<section class="relative overflow-hidden pt-10 pb-16 sm:pt-14 lg:pt-20 lg:pb-24">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div class="reveal">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="h-3.5 w-3.5" aria-hidden="true"><path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1z"/></svg>
+          <span data-i18n="heroBadge">منصة خدمات معتمدة وتأهيل مهني</span>
+        </span>
+
+        <h1 class="mt-6 text-[2rem] font-extrabold leading-[1.15] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]">
+          <span data-i18n="heroTitle1">خدمتك السريعة والمضمونة</span>
+          <span class="mt-1 block bg-gradient-to-l from-indigo-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent" data-i18n="heroTitle2">وفرصتك الحقيقية للنمو</span>
+        </h1>
+
+        <p class="mt-5 max-w-xl text-[15px] leading-8 text-ink-500 sm:text-base" data-i18n="heroDesc">
+          نجمع أمهر الفنيين والمبرمجين والمحاسبين المعتمدين تحت مظلة واحدة، ونفتح للمبتدئين مسار تدريب عملي مع مراكز شريكة ينتهي بالتشغيل.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#request" class="btn-primary btn-lg">
+            <span data-i18n="btnHeroClient">اطلب خدمة الآن</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#join" class="btn-secondary btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span data-i18n="btnHeroPro">انضم كمحترف معتمد</span>
+          </a>
+        </div>
+
+        <dl class="mt-10 grid max-w-lg grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4 sm:gap-x-4">
+          <div>
+            <dt class="text-xs font-semibold text-ink-400" data-i18n="statResponse">متوسط الاستجابة</dt>
+            <dd class="mt-1 text-xl font-extrabold text-ink" data-i18n="statResponseVal">15 دقيقة</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold text-ink-400" data-i18n="statVerified">فحص واختبار</dt>
+            <dd class="mt-1 text-xl font-extrabold text-ink" data-i18n="statVerifiedVal">100%</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold text-ink-400" data-i18n="statRating">تقييم العملاء</dt>
+            <dd class="mt-1 text-xl font-extrabold text-ink" data-i18n="statRatingVal">4.9 / 5</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold text-ink-400" data-i18n="statTracks">مسارات شريكة</dt>
+            <dd class="mt-1 text-xl font-extrabold text-ink" data-i18n="statTracksVal">+4</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="reveal" style="--delay:.12s">
+        <div class="grid grid-cols-5 grid-rows-6 gap-3 sm:gap-4">
+          <figure class="photo-card col-span-3 row-span-4">
+            <img src="assets/img/tech-tablet.jpg" alt="" width="900" height="1200" loading="eager" decoding="async">
+            <figcaption class="photo-card-cap">
+              <span class="text-[11px] font-semibold text-white/70" data-i18n="heroPhoto1">صيانة وتقنية</span>
+              <span class="text-sm font-bold text-white" data-i18n="heroPhoto1b">فنيون مفحوصون</span>
+            </figcaption>
+          </figure>
+          <figure class="photo-card col-span-2 row-span-3">
+            <img src="assets/img/dev-team.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
+            <figcaption class="photo-card-cap">
+              <span class="text-[11px] font-semibold text-white/70" data-i18n="heroPhoto2">برمجة</span>
+              <span class="text-sm font-bold text-white" data-i18n="heroPhoto2b">تطوير ويب</span>
+            </figcaption>
+          </figure>
+          <figure class="photo-card col-span-2 row-span-3">
+            <img src="assets/img/accounting.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
+            <figcaption class="photo-card-cap">
+              <span class="text-[11px] font-semibold text-white/70" data-i18n="heroPhoto3">محاسبة</span>
+              <span class="text-sm font-bold text-white" data-i18n="heroPhoto3b">تقارير مالية</span>
+            </figcaption>
+          </figure>
+          <div class="col-span-3 row-span-2 flex flex-col justify-center rounded-3xl border border-ink-100 bg-white p-5 shadow-soft">
+            <div class="flex items-center gap-2 text-amber-500">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true"><path d="M12 3l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.8 6.1 21l1.2-6.5L2.5 9.9 9.1 9z"/></svg>
+              <span class="text-sm font-extrabold text-ink">4.9</span>
+              <span class="text-xs font-medium text-ink-400" data-i18n="heroRatingNote">من تقييمات العملاء</span>
+            </div>
+            <p class="mt-2 text-xs leading-6 text-ink-500" data-i18n="heroRatingText">كل محترف يخضع لاختبار مهارة عملي وتحقق هوية قبل أول طلب.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Services ============ -->
+<section id="services" class="scroll-mt-24 border-t border-ink-100 bg-ink-50/60 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl reveal">
+      <span class="section-kicker" data-i18n="kickerServices">قطاعات الخدمة</span>
+      <h2 class="section-title" data-i18n="secServicesTitle">ثلاثة قطاعات، معيار واحد للجودة</h2>
+      <p class="section-sub" data-i18n="secServicesSub">اختر القطاع، وحدد الخدمة، ويتم ترشيح أفضل كفاءة معتمدة ومفحوصة خلال دقائق.</p>
+    </div>
+
+    <div class="mt-12 grid gap-6 md:grid-cols-3">
+      <article class="card card-hover reveal">
+        <div class="card-media">
+          <img src="assets/img/electrician.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="card-icon bg-rose-500/90">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M21 4l-3 3-2-2 3-3a5 5 0 00-6.4 6.4L4 17l3 3 8.6-8.6A5 5 0 0021 4z"/></svg>
+          </span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title" data-i18n="catMaintTitle">الصيانة المنزلية والحرفية</h3>
+          <p class="card-text" data-i18n="catMaintDesc">كهرباء، سباكة، تكييف وميكانيكا، صيانة سريعة بأعلى معايير الأمان داخل المنزل.</p>
+          <ul class="chip-row">
+            <li class="chip chip-rose" data-i18n="catMaintTag1">كهرباء</li>
+            <li class="chip chip-rose" data-i18n="catMaintTag2">سباكة</li>
+            <li class="chip chip-rose" data-i18n="catMaintTag3">تكييف وتبريد</li>
+          </ul>
+          <a href="#request" class="card-link" data-cat="maintenance">
+            <span data-i18n="btnOrderCat">اطلب من هذا القسم</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card card-hover reveal" style="--delay:.08s">
+        <div class="card-media">
+          <img src="assets/img/code-desk.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="card-icon bg-indigo-600/90">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M9 8l-4 4 4 4M15 8l4 4-4 4"/></svg>
+          </span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title" data-i18n="catTechTitle">البرمجة والتقنية</h3>
+          <p class="card-text" data-i18n="catTechDesc">تطوير مواقع وتطبيقات وقواعد بيانات ودعم فني، بواسطة مبرمجين مجتازين لاختبار عملي.</p>
+          <ul class="chip-row">
+            <li class="chip chip-indigo" data-i18n="catTechTag1">تطوير ويب</li>
+            <li class="chip chip-indigo" data-i18n="catTechTag2">دعم فني</li>
+            <li class="chip chip-indigo" data-i18n="catTechTag3">أنظمة سحابية</li>
+          </ul>
+          <a href="#request" class="card-link" data-cat="tech">
+            <span data-i18n="btnOrderCat">اطلب من هذا القسم</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card card-hover reveal" style="--delay:.16s">
+        <div class="card-media">
+          <img src="assets/img/accounting-docs.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="card-icon bg-emerald-600/90">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h.01M8 15h2M12 15h2M16 15h.01M8 18h6"/></svg>
+          </span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title" data-i18n="catBizTitle">المحاسبة والأعمال</h3>
+          <p class="card-text" data-i18n="catBizDesc">إمساك دفاتر، تقارير مالية، ومراجعة حسابات منظمة للشركات الناشئة والمتاجر.</p>
+          <ul class="chip-row">
+            <li class="chip chip-emerald" data-i18n="catBizTag1">محاسبة شركات</li>
+            <li class="chip chip-emerald" data-i18n="catBizTag2">تقارير مالية</li>
+            <li class="chip chip-emerald" data-i18n="catBizTag3">استشارات</li>
+          </ul>
+          <a href="#request" class="card-link" data-cat="business">
+            <span data-i18n="btnOrderCat">اطلب من هذا القسم</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section id="how" class="scroll-mt-24 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl reveal">
+      <span class="section-kicker" data-i18n="kickerHow">كيف نعمل</span>
+      <h2 class="section-title" data-i18n="secFlowTitle">ثلاث خطوات من الطلب إلى التسليم</h2>
+      <p class="section-sub" data-i18n="secFlowSub">لا وسطاء ولا مفاوضات على السعر: طلب واضح، محترف محدد، ومتابعة مرئية لكل مرحلة.</p>
+    </div>
+
+    <ol class="mt-12 grid gap-6 md:grid-cols-3">
+      <li class="step-card reveal">
+        <span class="step-num">01</span>
+        <h3 class="step-title" data-i18n="flow1Title">اطلب في دقيقة</h3>
+        <p class="step-text" data-i18n="flow1">حدد القطاع والخدمة والموعد، وأدخل بياناتك الأساسية فقط.</p>
+      </li>
+      <li class="step-card reveal" style="--delay:.08s">
+        <span class="step-num">02</span>
+        <h3 class="step-title" data-i18n="flow2Title">نرشّح لك المحترف</h3>
+        <p class="step-text" data-i18n="flow2">يتم ترشيح متخصص مفحوص الهوية ومجتاز لاختبار المهارة في نفس القطاع.</p>
+      </li>
+      <li class="step-card reveal" style="--delay:.16s">
+        <span class="step-num">03</span>
+        <h3 class="step-title" data-i18n="flow3Title">تنفيذ وتقييم</h3>
+        <p class="step-text" data-i18n="flow3">تتابع مراحل التنفيذ في لوحة المتابعة، وتُقيّم الخدمة بعد الانتهاء.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ Why ============ -->
+<section class="border-y border-ink-100 bg-ink-950 py-16 text-white lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-10 lg:grid-cols-12 lg:gap-16">
+      <div class="lg:col-span-5 reveal">
+        <span class="section-kicker text-indigo-300" data-i18n="kickerWhy">لماذا إتقان</span>
+        <h2 class="mt-3 text-2xl font-extrabold leading-snug tracking-tight sm:text-4xl" data-i18n="secWhyTitle">الثقة ليست وعدًا، بل إجراء</h2>
+        <p class="mt-4 text-sm leading-8 text-white/60 sm:text-base" data-i18n="secWhySub">كل ما نقدمه مبني على ثلاث ركائز: فحص قبل التشغيل، سعر واضح قبل البدء، وتقييم بعد الانتهاء.</p>
+        <a href="#join" class="btn-light mt-8">
+          <span data-i18n="btnJoinCta">قدّم للانضمام كمحترف</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+        <div class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M13 2L4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></svg></span>
+          <h3 class="why-title" data-i18n="pillar1Title">سرعة استجابة</h3>
+          <p class="why-text" data-i18n="pillar1Desc">توجيه فوري لأقرب متخصص معتمد مع متابعة حية لكل مرحلة من مراحل التنفيذ.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:.06s">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3 class="why-title" data-i18n="pillar2Title">فحص المصداقية والمهارة</h3>
+          <p class="why-text" data-i18n="pillar2Desc">اختبار مهارة عملي وتحقق كامل من الهوية قبل السماح لأي شخص بالعمل باسم الشركة.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:.12s">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M12 3l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.8 6.1 21l1.2-6.5L2.5 9.9 9.1 9z"/></svg></span>
+          <h3 class="why-title" data-i18n="pillar3Title">ضمان وجودة مقاسة</h3>
+          <p class="why-text" data-i18n="pillar3Desc">تسعير واضح مسبقًا ونظام تقييم شفاف يرفع مستوى الاحترافية باستمرار.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:.18s">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v4c0 1.6 2.7 3 6 3s6-1.4 6-3v-4"/></svg></span>
+          <h3 class="why-title" data-i18n="pillar4Title">تدريب ينتهي بعمل</h3>
+          <p class="why-text" data-i18n="pillar4Desc">شراكات مع ورش ومراكز تدريب معتمدة لتأهيل المبتدئين وإلحاقهم مباشرة بفريقنا.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Training ============ -->
+<section id="training" class="scroll-mt-24 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+      <div class="max-w-2xl reveal">
+        <span class="section-kicker" data-i18n="kickerTraining">التدريب والتأهيل</span>
+        <h2 class="section-title" data-i18n="trainTitle">تعلّم مهارة، واخرج بعمل</h2>
+        <p class="section-sub" data-i18n="trainSub">تدريب عملي في ورش ومراكز شريكة، ثم تقييم من إتقان، ثم انضمام مباشر لفريق التشغيل.</p>
+      </div>
+      <a href="#request" class="btn-secondary shrink-0">
+        <span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span>
+      </a>
+    </div>
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="track-card reveal">
+        <div class="track-media">
+          <img src="assets/img/workshop.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="track-badge" data-i18n="trackElecLevel">للمبتدئين</span>
+        </div>
+        <div class="track-body">
+          <h3 class="track-title" data-i18n="trackElecTitle">تأسيس وصيانة الكهرباء</h3>
+          <dl class="track-meta">
+            <div><dt data-i18n="durationLbl">المدة</dt><dd data-i18n="trackElecDuration">6 أسابيع (80% عملي)</dd></div>
+            <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackElecPartner">مركز تدريب فني معتمد</dd></div>
+            <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackElecOutcome">اعتماد إتقان ثم فريق الصيانة</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="track-card reveal" style="--delay:.06s">
+        <div class="track-media">
+          <img src="assets/img/hvac.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="track-badge" data-i18n="trackMechLevel">الأكثر طلبًا</span>
+        </div>
+        <div class="track-body">
+          <h3 class="track-title" data-i18n="trackMechTitle">صيانة التكييف والتبريد</h3>
+          <dl class="track-meta">
+            <div><dt data-i18n="durationLbl">المدة</dt><dd data-i18n="trackMechDuration">8 أسابيع (ورش ميدانية)</dd></div>
+            <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackMechPartner">ورش هندسية شريكة</dd></div>
+            <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackMechOutcome">شهادة كفاءة وتشغيل بالطلبات</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="track-card reveal" style="--delay:.12s">
+        <div class="track-media">
+          <img src="assets/img/bootcamp.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="track-badge" data-i18n="trackWebLevel">عن بُعد</span>
+        </div>
+        <div class="track-body">
+          <h3 class="track-title" data-i18n="trackWebTitle">تطوير تطبيقات الويب</h3>
+          <dl class="track-meta">
+            <div><dt data-i18n="durationLbl">المدة</dt><dd data-i18n="trackWebDuration">10 أسابيع (مشاريع حقيقية)</dd></div>
+            <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackWebPartner">حاضنة برمجية شريكة</dd></div>
+            <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackWebOutcome">اختبار كود ومشاريع عملاء</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="track-card reveal" style="--delay:.18s">
+        <div class="track-media">
+          <img src="assets/img/accounting-work.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <span class="track-badge" data-i18n="trackAccLevel">لخريجي التجارة</span>
+        </div>
+        <div class="track-body">
+          <h3 class="track-title" data-i18n="trackAccTitle">المحاسبة العملية</h3>
+          <dl class="track-meta">
+            <div><dt data-i18n="durationLbl">المدة</dt><dd data-i18n="trackAccDuration">6 أسابيع (تطبيق مباشر)</dd></div>
+            <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackAccPartner">معهد علوم تجارية</dd></div>
+            <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackAccOutcome">تقييم عملي وفرص محاسبة</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+
+    <div class="mt-8 rounded-3xl border border-indigo-100 bg-indigo-50/70 p-6 sm:p-8 reveal">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div class="max-w-2xl">
+          <h3 class="text-base font-extrabold text-ink sm:text-lg" data-i18n="trainPartnerBannerTitle">نموذج الشراكة (Train-to-Hire)</h3>
+          <p class="mt-2 text-sm leading-7 text-ink-500" data-i18n="trainPartnerBannerDesc">التدريب العملي يحتاج ورشًا مجهزة، لذلك نتعاون مع مراكز معتمدة للتأهيل الميداني، ثم يخضع المتدرب لتقييم إتقان قبل الانضمام لفريق التشغيل.</p>
+        </div>
+        <a href="#join" class="btn-primary shrink-0">
+          <span data-i18n="btnStartTraining">ابدأ المسار</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Request ============ -->
+<section id="request" class="scroll-mt-24 border-t border-ink-100 bg-ink-50/60 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-10 lg:grid-cols-12 lg:gap-16">
+      <div class="lg:col-span-5 reveal">
+        <span class="section-kicker" data-i18n="kickerRequest">اطلب خدمة</span>
+        <h2 class="section-title" data-i18n="reqTitle">اطلب خدمتك في ثوانٍ</h2>
+        <p class="section-sub" data-i18n="reqSub">اختر التخصص وأدخل تفاصيل الطلب، وسيتم تعيين أقرب متخصص معتمد من فريق إتقان.</p>
+
+        <ul class="mt-8 space-y-4">
+          <li class="flex items-start gap-3">
+            <span class="bullet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <p class="text-sm leading-7 text-ink-500" data-i18n="reqPoint1">سعر واضح قبل بدء التنفيذ، بدون مفاجآت بعد الانتهاء.</p>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="bullet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <p class="text-sm leading-7 text-ink-500" data-i18n="reqPoint2">كود متابعة لكل طلب لمتابعة المراحل في لوحة المتابعة.</p>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="bullet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <p class="text-sm leading-7 text-ink-500" data-i18n="reqPoint3">تقييم الخدمة بعد الانتهاء يحافظ على مستوى الفريق.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div class="rounded-3xl border border-ink-100 bg-white p-6 shadow-soft sm:p-8">
+          <form id="request-form" novalidate>
+            <fieldset>
+              <legend class="field-label" data-i18n="lblCategory">اختر القطاع</legend>
+              <div class="mt-3 grid gap-3 sm:grid-cols-3" id="category-picker">
+                <label class="cat-option">
+                  <input type="radio" name="category" value="maintenance" class="sr-only" checked>
+                  <span class="cat-option-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M21 4l-3 3-2-2 3-3a5 5 0 00-6.4 6.4L4 17l3 3 8.6-8.6A5 5 0 0021 4z"/></svg>
+                    <span data-i18n="catMaintShort">صيانة</span>
+                  </span>
+                </label>
+                <label class="cat-option">
+                  <input type="radio" name="category" value="tech" class="sr-only">
+                  <span class="cat-option-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M9 8l-4 4 4 4M15 8l4 4-4 4"/></svg>
+                    <span data-i18n="catTechShort">برمجة</span>
+                  </span>
+                </label>
+                <label class="cat-option">
+                  <input type="radio" name="category" value="business" class="sr-only">
+                  <span class="cat-option-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h.01M8 15h2M12 15h2M16 15h.01M8 18h6"/></svg>
+                    <span data-i18n="catBizShort">محاسبة</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="mt-5 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="req-sub" class="field-label" data-i18n="lblSubService">نوع الخدمة المطلوبة</label>
+                <select id="req-sub" name="sub" class="field-input"></select>
+              </div>
+              <div>
+                <label for="req-urgency" class="field-label" data-i18n="lblUrgency">درجة الاستعجال</label>
+                <select id="req-urgency" name="urgency" class="field-input">
+                  <option value="fast" data-i18n="urgFast">عاجل (خلال ساعات)</option>
+                  <option value="scheduled" data-i18n="urgScheduled">موعد محدد</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mt-4 grid gap-4 sm:grid-cols-3">
+              <div>
+                <label for="req-name" class="field-label" data-i18n="lblClientName">اسم العميل</label>
+                <input id="req-name" name="name" type="text" autocomplete="name" required class="field-input" placeholder="الاسم الكامل">
+              </div>
+              <div>
+                <label for="req-phone" class="field-label" data-i18n="lblPhone">رقم الهاتف</label>
+                <input id="req-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required class="field-input" placeholder="01xxxxxxxxx">
+              </div>
+              <div>
+                <label for="req-city" class="field-label" data-i18n="lblCity">العنوان / المنطقة</label>
+                <input id="req-city" name="city" type="text" required class="field-input" placeholder="المدينة أو الحي">
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label for="req-desc" class="field-label" data-i18n="lblDesc">وصف مختصر للمطلوب</label>
+              <textarea id="req-desc" name="desc" rows="3" required class="field-input resize-none" placeholder="اكتب وصفًا قصيرًا للمشكلة أو المطلوب…"></textarea>
+            </div>
+
+            <p id="request-error" class="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn-primary btn-lg mt-5 w-full justify-center">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+              <span data-i18n="btnSubmitReq">تأكيد وإرسال الطلب</span>
+            </button>
+            <p class="mt-3 text-center text-[11px] leading-5 text-ink-400" data-i18n="demoNoteForm">نسخة تجريبية: يتم حفظ الطلب على جهازك فقط، بدون إرسال لأي جهة خارجية.</p>
+          </form>
+
+          <div id="request-success" class="hidden" aria-live="polite">
+            <div class="flex items-start gap-4">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-500 text-white">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-extrabold text-ink" data-i18n="reqSuccessTitle">تم استلام طلبك</h3>
+                <p class="mt-1 text-sm text-ink-500" data-i18n="reqSuccessSub">احتفظ بكود المتابعة لعرض حالة الطلب في لوحة المتابعة.</p>
+              </div>
+            </div>
+            <div class="mt-5 rounded-2xl border border-ink-100 bg-ink-50 p-4">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <div class="text-[11px] font-semibold text-ink-400" data-i18n="reqTrackCode">كود المتابعة</div>
+                  <div id="request-code" class="mt-1 font-mono text-xl font-bold tracking-wide text-ink">—</div>
+                </div>
+                <div class="text-end">
+                  <div class="text-[11px] font-semibold text-ink-400" data-i18n="reqAssignedPro">المتخصص المرشح</div>
+                  <div id="request-pro" class="mt-1 text-sm font-bold text-ink">—</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <a href="#dashboard" class="btn-primary"><span data-i18n="btnGoDashboard">متابعة الطلب في اللوحة</span></a>
+              <button type="button" id="request-again" class="btn-secondary" data-i18n="btnNewReq">تقديم طلب آخر</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Join ============ -->
+<section id="join" class="scroll-mt-24 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl reveal">
+      <span class="section-kicker" data-i18n="kickerJoin">انضم كمحترف</span>
+      <h2 class="section-title" data-i18n="joinTitle">انضم لفريق محترفي إتقان</h2>
+      <p class="section-sub" data-i18n="joinSub">تدفق مستمر للطلبات وحماية لحقك المهني، بعد اجتياز اختبار الكفاءة والمصداقية.</p>
+    </div>
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-3">
+      <div class="step-card reveal"><span class="step-num">01</span><h3 class="step-title" data-i18n="step1">البيانات والخبرة</h3><p class="step-text" data-i18n="step1Text">اسمك، تخصصك، وسنوات خبرتك مع نبذة عن أعمالك.</p></div>
+      <div class="step-card reveal" style="--delay:.06s"><span class="step-num">02</span><h3 class="step-title" data-i18n="step2">اختبار المهارة والمصداقية</h3><p class="step-text" data-i18n="step2Text">ثلاثة مواقف عملية تقيس جاهزيتك للعمل باسم الشركة.</p></div>
+      <div class="step-card reveal" style="--delay:.12s"><span class="step-num">03</span><h3 class="step-title" data-i18n="step3">الاعتماد والتشغيل</h3><p class="step-text" data-i18n="step3Text">مراجعة الطلب واعتمادك ثم إسناد الطلبات المناسبة.</p></div>
+    </div>
+
+    <div class="mt-8 rounded-3xl border border-ink-100 bg-white p-6 shadow-soft sm:p-8">
+      <form id="join-form" novalidate>
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div>
+            <label for="pro-name" class="field-label" data-i18n="lblFullName">الاسم الكامل</label>
+            <input id="pro-name" type="text" autocomplete="name" required class="field-input">
+          </div>
+          <div>
+            <label for="pro-spec" class="field-label" data-i18n="lblSpecialty">التخصص المهني</label>
+            <select id="pro-spec" class="field-input">
+              <option value="maintenance" data-i18n="catMaintShort">صيانة</option>
+              <option value="tech" data-i18n="catTechShort">برمجة</option>
+              <option value="business" data-i18n="catBizShort">محاسبة</option>
+            </select>
+          </div>
+          <div>
+            <label for="pro-exp" class="field-label" data-i18n="lblExp">سنوات الخبرة</label>
+            <input id="pro-exp" type="number" min="0" max="40" value="3" required class="field-input">
+          </div>
+        </div>
+        <div class="mt-4">
+          <label for="pro-portfolio" class="field-label" data-i18n="lblPortfolio">نبذة عن أعمالك أو شهاداتك</label>
+          <textarea id="pro-portfolio" rows="2" required class="field-input resize-none"></textarea>
+        </div>
+
+        <div class="mt-6 rounded-2xl border border-ink-100 bg-ink-50/70 p-5">
+          <h3 class="text-sm font-extrabold text-ink" data-i18n="quizTitle">اختبار الكفاءة والمصداقية</h3>
+          <p class="mt-1 text-xs text-ink-400" data-i18n="quizDesc">اختر الإجراء المهني الصحيح في كل موقف.</p>
+          <div id="quiz" class="mt-4 space-y-4"></div>
+        </div>
+
+        <p id="join-error" class="form-error" role="alert" hidden></p>
+
+        <button type="submit" class="btn-primary btn-lg mt-5">
+          <span data-i18n="btnSubmitPro">إرسال الطلب وحساب النتيجة</span>
+        </button>
+      </form>
+
+      <div id="join-success" class="hidden" aria-live="polite">
+        <h3 class="text-lg font-extrabold text-ink" data-i18n="proResultTitle">تم تسجيل طلبك</h3>
+        <div class="mt-4 flex flex-wrap items-center gap-6 rounded-2xl border border-ink-100 bg-ink-50 p-5">
+          <div>
+            <div class="text-[11px] font-semibold text-ink-400" data-i18n="proScoreLbl">نتيجة الاختبار</div>
+            <div id="join-score" class="mt-1 text-3xl font-extrabold text-ink">0%</div>
+          </div>
+          <p id="join-verdict" class="max-w-md text-sm font-semibold leading-7 text-ink-600"></p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a href="#dashboard" class="btn-primary"><span data-i18n="btnGoDashboard">لوحة المتابعة</span></a>
+          <button type="button" id="join-again" class="btn-secondary" data-i18n="btnApplyAgain">تقديم طلب آخر</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Dashboard ============ -->
+<section id="dashboard" class="scroll-mt-24 border-t border-ink-100 bg-ink-50/60 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+      <div class="reveal">
+        <span class="section-kicker" data-i18n="kickerDashboard">لوحة المتابعة</span>
+        <h2 class="section-title" data-i18n="dashTitle">تابع الطلبات والكوادر</h2>
+        <p class="section-sub" data-i18n="dashSub">عرض العميل لمتابعة مراحل التنفيذ، وعرض الإدارة لمتابعة الطلبات والمتقدمين والمتدربين.</p>
+      </div>
+      <div class="inline-flex rounded-2xl border border-ink-100 bg-white p-1 shadow-sm">
+        <button type="button" class="tab-btn is-active" data-mode="client" data-i18n="modeClient">عرض العميل</button>
+        <button type="button" class="tab-btn" data-mode="admin" data-i18n="modeAdmin">إدارة الشركة</button>
+      </div>
+    </div>
+
+    <p class="mt-4 inline-flex items-center gap-2 rounded-full bg-amber-50 px-3 py-1 text-[11px] font-semibold text-amber-700">
+      <span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span>
+      <span data-i18n="demoBadge">بيانات تجريبية للعرض</span>
+    </p>
+
+    <div id="dashboard-body" class="mt-8"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="scroll-mt-24 py-16 lg:py-24">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div class="text-center reveal">
+      <span class="section-kicker" data-i18n="kickerFaq">أسئلة متكررة</span>
+      <h2 class="section-title" data-i18n="faqTitle">قبل أن تطلب</h2>
+    </div>
+
+    <div class="mt-10 divide-y divide-ink-100 rounded-3xl border border-ink-100 bg-white">
+      <details class="faq-item" open>
+        <summary><span data-i18n="faq1Q">كيف يتم التأكد من كفاءة المحترف؟</span></summary>
+        <p data-i18n="faq1A">كل متقدم يمر بثلاث مراحل: تحقق من الهوية، اختبار مهارة عملي في تخصصه، ثم مراجعة أعماله السابقة. لا يتم إسناد أي طلب قبل اجتياز المراحل الثلاث.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span data-i18n="faq2Q">كيف أتابع حالة طلبي؟</span></summary>
+        <p data-i18n="faq2A">كل طلب يحصل على كود متابعة، وتظهر مراحله في لوحة المتابعة: تم الاستلام، تم التعيين، قيد التنفيذ، ثم مكتمل.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span data-i18n="faq3Q">هل التدريب مناسب لمن يبدأ من الصفر؟</span></summary>
+        <p data-i18n="faq3A">نعم، المسارات مصممة للمبتدئين وتبدأ من الأساسيات، مع نسبة كبيرة من التدريب العملي في ورش مجهزة.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span data-i18n="faq4Q">هل يمكن العمل عن بُعد؟</span></summary>
+        <p data-i18n="faq4A">مسارات البرمجة والمحاسبة تتيح العمل عن بُعد، بينما تحتاج مسارات الصيانة والتكييف إلى تنفيذ ميداني.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span data-i18n="faq5Q">كيف يتم تحديد السعر؟</span></summary>
+        <p data-i18n="faq5A">يتم الاتفاق على السعر وتفاصيل العمل قبل بدء التنفيذ، وأي عمل إضافي يحتاج موافقة العميل أولًا.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="pb-16 lg:pb-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="cta-band reveal">
+      <div class="relative z-10 max-w-2xl">
+        <h2 class="text-2xl font-extrabold leading-snug tracking-tight sm:text-3xl" data-i18n="ctaTitle">جاهز تبدأ؟</h2>
+        <p class="mt-3 text-sm leading-7 text-white/75 sm:text-base" data-i18n="ctaText">اطلب خدمة الآن، أو قدّم طلب انضمام لفريق المحترفين وابدأ أول اختبار كفاءة.</p>
+      </div>
+      <div class="relative z-10 flex flex-wrap gap-3">
+        <a href="#request" class="btn-light btn-lg"><span data-i18n="ctaOrder">اطلب خدمة</span></a>
+        <a href="#join" class="btn-outline-light btn-lg"><span data-i18n="ctaJoin">انضم كمحترف</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="border-t border-ink-100 bg-white py-12">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-12">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1z"/></svg>
+          </span>
+          <div>
+            <div class="text-sm font-extrabold text-ink" data-i18n="brandName">إتقان للمحترفين</div>
+            <div class="text-[11px] font-semibold text-ink-400" data-i18n="brandTag">خدمات معتمدة • تأهيل وتشغيل</div>
+          </div>
+        </div>
+        <p class="mt-4 max-w-sm text-sm leading-7 text-ink-500" data-i18n="footerSub">منظومة خدمات وتأهيل مهني: محترفون مفحوصون، سعر واضح، ومتابعة مرئية لكل طلب.</p>
+      </div>
+
+      <nav class="md:col-span-3" aria-label="Footer">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-ink-400" data-i18n="footerLinks">روابط</h3>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="#services" class="footer-link" data-i18n="navServices">الخدمات</a></li>
+          <li><a href="#training" class="footer-link" data-i18n="navTraining">التدريب والتأهيل</a></li>
+          <li><a href="#join" class="footer-link" data-i18n="navJoin">انضم كمحترف</a></li>
+          <li><a href="#dashboard" class="footer-link" data-i18n="navDashboard">لوحة المتابعة</a></li>
+          <li><a href="#faq" class="footer-link" data-i18n="navFaq">الأسئلة الشائعة</a></li>
+        </ul>
+      </nav>
+
+      <div class="md:col-span-4">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-ink-400" data-i18n="footerContact">تواصل</h3>
+        <p class="mt-4 text-sm leading-7 text-ink-500" data-i18n="footerContactText">للاستفسارات وطلبات الشراكة، أرسل طلبًا من النموذج وسيتم التواصل معك.</p>
+        <a href="#request" class="btn-secondary mt-4"><span data-i18n="ctaOrder">اطلب خدمة</span></a>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col gap-3 border-t border-ink-100 pt-6 text-xs text-ink-400 sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="year">2026</span> <span data-i18n="brandName">إتقان للمحترفين</span></p>
+      <p data-i18n="footerDemo">نسخة عرض تجريبية — البيانات محفوظة محليًا على هذا الجهاز.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Rating modal -->
+<div id="rating-modal" class="modal" hidden>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="rating-title">
+    <div class="flex items-start justify-between gap-4">
+      <h3 id="rating-title" class="text-base font-extrabold text-ink" data-i18n="rateModalTitle">تقييم جودة الخدمة</h3>
+      <button type="button" class="icon-btn" data-close-modal aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-4 w-4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p id="rating-subtitle" class="mt-1 text-xs font-semibold text-ink-400"></p>
+    <div id="star-selector" class="mt-5 flex justify-center gap-1"></div>
+    <textarea id="rating-comment" rows="3" class="field-input mt-4 resize-none" placeholder="ملاحظاتك…"></textarea>
+    <div class="mt-5 flex justify-end gap-2">
+      <button type="button" class="btn-secondary" data-close-modal data-i18n="btnCancel">إلغاء</button>
+      <button type="button" id="rating-submit" class="btn-primary" data-i18n="btnSubmitRating">إرسال التقييم</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
