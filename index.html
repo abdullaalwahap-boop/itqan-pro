@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="assets/css/tailwind.css">
 <link rel="stylesheet" href="assets/css/site.css">
 <script type="application/ld+json">
@@ -337,9 +338,7 @@
         <h2 class="section-title" data-i18n="trainTitle">تعلّم مهارة، واخرج بعمل</h2>
         <p class="section-sub" data-i18n="trainSub">تدريب عملي في ورش ومراكز شريكة، ثم تقييم من إتقان، ثم انضمام مباشر لفريق التشغيل.</p>
       </div>
-      <a href="#request" class="btn-secondary shrink-0">
-        <span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span>
-      </a>
+      <button type="button" class="btn-secondary shrink-0" data-train=""><span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span></button>
     </div>
 
     <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -355,6 +354,7 @@
             <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackElecPartner">مركز تدريب فني معتمد</dd></div>
             <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackElecOutcome">اعتماد إتقان ثم فريق الصيانة</dd></div>
           </dl>
+          <button type="button" class="btn-primary mt-5 w-full justify-center" data-train="elec"><span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span></button>
         </div>
       </article>
 
@@ -370,6 +370,7 @@
             <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackMechPartner">ورش هندسية شريكة</dd></div>
             <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackMechOutcome">شهادة كفاءة وتشغيل بالطلبات</dd></div>
           </dl>
+          <button type="button" class="btn-primary mt-5 w-full justify-center" data-train="mech"><span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span></button>
         </div>
       </article>
 
@@ -385,6 +386,7 @@
             <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackWebPartner">حاضنة برمجية شريكة</dd></div>
             <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackWebOutcome">اختبار كود ومشاريع عملاء</dd></div>
           </dl>
+          <button type="button" class="btn-primary mt-5 w-full justify-center" data-train="web"><span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span></button>
         </div>
       </article>
 
@@ -400,6 +402,7 @@
             <div><dt data-i18n="partnerLbl">الجهة الشريكة</dt><dd data-i18n="trackAccPartner">معهد علوم تجارية</dd></div>
             <div><dt data-i18n="outcomeLbl">المخرج</dt><dd data-i18n="trackAccOutcome">تقييم عملي وفرص محاسبة</dd></div>
           </dl>
+          <button type="button" class="btn-primary mt-5 w-full justify-center" data-train="acc"><span data-i18n="btnBookSeat">احجز مقعدك التدريبي</span></button>
         </div>
       </article>
     </div>
@@ -410,10 +413,10 @@
           <h3 class="text-base font-extrabold text-ink sm:text-lg" data-i18n="trainPartnerBannerTitle">نموذج الشراكة (Train-to-Hire)</h3>
           <p class="mt-2 text-sm leading-7 text-ink-500" data-i18n="trainPartnerBannerDesc">التدريب العملي يحتاج ورشًا مجهزة، لذلك نتعاون مع مراكز معتمدة للتأهيل الميداني، ثم يخضع المتدرب لتقييم إتقان قبل الانضمام لفريق التشغيل.</p>
         </div>
-        <a href="#join" class="btn-primary shrink-0">
+        <button type="button" class="btn-primary shrink-0" data-train="">
           <span data-i18n="btnStartTraining">ابدأ المسار</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
+        </button>
       </div>
     </div>
   </div>
@@ -501,6 +504,25 @@
                 <label for="req-city" class="field-label" data-i18n="lblCity">العنوان / المنطقة</label>
                 <input id="req-city" name="city" type="text" required class="field-input" placeholder="المدينة أو الحي">
               </div>
+            </div>
+
+            <div class="mt-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="field-label" data-i18n="lblMapPick">حدد موقع الخدمة على الخريطة</span>
+                <button type="button" id="geo-btn" class="btn-secondary !px-3 !py-1.5 !text-xs">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>
+                  <span data-i18n="btnMyLocation">تحديد موقعي الحالي</span>
+                </button>
+              </div>
+              <div id="map-wrap" class="map-wrap mt-2" dir="ltr">
+                <div id="pick-map" class="pick-map" role="application" aria-label="Map"></div>
+              </div>
+              <div class="mt-2 flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+                <span id="map-coords" class="coord-badge" dir="ltr" data-empty="1"></span>
+                <span id="map-status" class="text-ink-400" aria-live="polite"></span>
+                <button type="button" id="map-clear" class="text-rose-600 hover:underline" hidden data-i18n="btnClearPin">إزالة الدبوس</button>
+              </div>
+              <p class="mt-1 text-[11px] text-ink-400" data-i18n="mapHint">اضغط على الخريطة أو اسحب الدبوس لتحديد الموقع، وسيتم تحديث العنوان تلقائيًا.</p>
             </div>
 
             <div class="mt-4">
@@ -738,6 +760,75 @@
   </div>
 </footer>
 
+<!-- Training registration modal -->
+<div id="training-modal" class="modal" hidden>
+  <div class="modal-panel modal-wide" role="dialog" aria-modal="true" aria-labelledby="training-title">
+    <div class="flex items-start justify-between gap-4">
+      <h3 id="training-title" class="text-base font-extrabold text-ink" data-i18n="trainModalTitle">تسجيل مقعد تدريبي</h3>
+      <button type="button" class="icon-btn" data-close-training aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-4 w-4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <form id="training-form" class="mt-4 space-y-4" novalidate>
+      <div id="training-form-fields" class="space-y-4">
+        <div>
+          <label for="tr-track" class="field-label" data-i18n="lblTrack">المسار التدريبي</label>
+          <select id="tr-track" class="field-input"></select>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="tr-name" class="field-label" data-i18n="lblFullName">الاسم الكامل</label>
+            <input id="tr-name" type="text" autocomplete="name" required class="field-input">
+          </div>
+          <div>
+            <label for="tr-phone" class="field-label" data-i18n="lblPhone">رقم الهاتف</label>
+            <input id="tr-phone" type="tel" inputmode="tel" autocomplete="tel" required class="field-input" placeholder="01xxxxxxxxx">
+          </div>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="tr-level" class="field-label" data-i18n="lblCurrentLevel">المستوى الحالي</label>
+            <select id="tr-level" class="field-input">
+              <option value="beginner" data-i18n="lvlBeginner">مبتدئ من الصفر</option>
+              <option value="basic" data-i18n="lvlBasic">لدي خلفية بسيطة</option>
+            </select>
+          </div>
+          <div>
+            <label for="tr-schedule" class="field-label" data-i18n="lblSchedule">الموعد المفضل</label>
+            <select id="tr-schedule" class="field-input">
+              <option value="morning" data-i18n="schedMorning">صباحًا (9 ص - 1 م)</option>
+              <option value="evening" data-i18n="schedEvening">مساءً (5 م - 9 م)</option>
+              <option value="weekend" data-i18n="schedWeekend">الجمعة والسبت</option>
+              <option value="flex" data-i18n="schedFlex">مرن / حسب المتاح</option>
+            </select>
+          </div>
+        </div>
+        <p id="training-error" class="form-error" role="alert" hidden></p>
+        <div class="flex justify-end gap-2 pt-1">
+          <button type="button" class="btn-secondary" data-close-training data-i18n="btnCancel">إلغاء</button>
+          <button type="submit" class="btn-primary" data-i18n="btnConfirmSeat">تأكيد الحجز</button>
+        </div>
+      </div>
+      <div id="training-success" class="hidden" aria-live="polite">
+        <div class="flex items-start gap-4">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-500 text-white">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+          <div>
+            <h4 class="text-base font-extrabold text-ink" data-i18n="trainSuccessTitle">تم تسجيل مقعدك</h4>
+            <p class="mt-1 text-sm text-ink-500" data-i18n="trainSuccessSub">حالتك الآن: قيد التأهيل بالمركز الشريك. ستجد بياناتك في لوحة المتابعة.</p>
+            <p class="mt-3 font-mono text-lg font-bold text-ink" id="training-code"></p>
+          </div>
+        </div>
+        <div class="mt-5 flex flex-wrap justify-end gap-2">
+          <button type="button" class="btn-secondary" data-close-training data-i18n="btnClose">إغلاق</button>
+          <a href="#dashboard" class="btn-primary" id="training-go-dash" data-i18n="btnViewTrainees">عرض المتدربين في اللوحة</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
 <!-- Rating modal -->
 <div id="rating-modal" class="modal" hidden>
   <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="rating-title">
@@ -759,6 +850,7 @@
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
+<script src="assets/vendor/leaflet/leaflet.js"></script>
 <script src="assets/js/app.js" defer></script>
 </body>
 </html>
