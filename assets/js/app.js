@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var STORAGE_STATE = 'itqan_pro_state_v1';
+  var STORAGE_STATE = 'itqan_pro_state_v2';
   var STORAGE_LANG = 'itqan_pro_lang';
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -294,6 +294,53 @@
     }
   };
 
+
+  var EXTRA_I18N = {
+    ar: {
+      trainModalTitle: 'تسجيل مقعد تدريبي', lblTrack: 'المسار التدريبي', lblSchedule: 'الموعد المفضل',
+      lblCurrentLevel: 'المستوى الحالي', lvlBeginner: 'مبتدئ من الصفر', lvlBasic: 'لدي خلفية بسيطة',
+      schedMorning: 'صباحًا (9 ص - 1 م)', schedEvening: 'مساءً (5 م - 9 م)',
+      schedWeekend: 'الجمعة والسبت', schedFlex: 'مرن / حسب المتاح',
+      btnConfirmSeat: 'تأكيد الحجز', btnClose: 'إغلاق',
+      trainSuccessTitle: 'تم تسجيل مقعدك',
+      trainSuccessSub: 'حالتك الآن: قيد التأهيل بالمركز الشريك. ستجد بياناتك في لوحة المتابعة.',
+      btnViewTrainees: 'عرض المتدربين في اللوحة',
+      traineeQualifying: 'قيد التأهيل بالمركز الشريك', traineeTraining: 'في التدريب العملي', traineeCertified: 'مُعتمد',
+      thLevel: 'المستوى', thSchedule: 'الموعد',
+      lblMapPick: 'حدد موقع الخدمة على الخريطة', btnMyLocation: 'تحديد موقعي الحالي', btnClearPin: 'إزالة الدبوس',
+      mapHint: 'اضغط على الخريطة أو اسحب الدبوس لتحديد الموقع، وسيتم تحديث العنوان تلقائيًا.',
+      mapNone: 'لم يتم تحديد موقع', mapLocating: 'جارٍ تحديد الموقع…',
+      mapAddressSet: 'تم تحديث العنوان من الخريطة', mapCoordsOnly: 'تعذر جلب العنوان، تم حفظ الإحداثيات',
+      mapGeoDenied: 'تم رفض إذن الموقع. اضغط على الخريطة لتحديد موقعك يدويًا.',
+      mapGeoFailed: 'تعذر تحديد موقعك. اضغط على الخريطة لتحديد الموقع.',
+      mapUnsupported: 'جهازك لا يدعم تحديد الموقع.', mapOpen: 'افتح في خرائط OpenStreetMap', mapLocation: 'الموقع',
+      toastTraining: 'تم تسجيل مقعدك التدريبي'
+    },
+    en: {
+      trainModalTitle: 'Training seat registration', lblTrack: 'Training track', lblSchedule: 'Preferred schedule',
+      lblCurrentLevel: 'Current level', lvlBeginner: 'Starting from scratch', lvlBasic: 'I have some basics',
+      schedMorning: 'Morning (9 AM - 1 PM)', schedEvening: 'Evening (5 PM - 9 PM)',
+      schedWeekend: 'Friday and Saturday', schedFlex: 'Flexible / whenever available',
+      btnConfirmSeat: 'Confirm seat', btnClose: 'Close',
+      trainSuccessTitle: 'Your seat is registered',
+      trainSuccessSub: 'Your status is now: in qualification at the partner centre. Your record is in the dashboard.',
+      btnViewTrainees: 'View trainees in the dashboard',
+      traineeQualifying: 'In qualification at the partner centre', traineeTraining: 'In hands-on training', traineeCertified: 'Certified',
+      thLevel: 'Level', thSchedule: 'Schedule',
+      lblMapPick: 'Pin the service location on the map', btnMyLocation: 'Use my current location', btnClearPin: 'Clear pin',
+      mapHint: 'Tap the map or drag the pin to set the location. The address updates automatically.',
+      mapNone: 'No location selected', mapLocating: 'Locating…',
+      mapAddressSet: 'Address updated from the map', mapCoordsOnly: 'Address lookup failed, coordinates saved',
+      mapGeoDenied: 'Location permission denied. Tap the map to set it manually.',
+      mapGeoFailed: 'Could not get your location. Tap the map to set the location.',
+      mapUnsupported: 'This device does not support location.', mapOpen: 'Open in OpenStreetMap', mapLocation: 'Location',
+      toastTraining: 'Your training seat is registered'
+    }
+  };
+  Object.keys(EXTRA_I18N).forEach(function (l) {
+    Object.keys(EXTRA_I18N[l]).forEach(function (k) { I18N[l][k] = EXTRA_I18N[l][k]; });
+  });
+
   var lang = 'ar';
   function t(key) {
     var dict = I18N[lang] || I18N.ar;
@@ -345,10 +392,12 @@
     requests: [
       { id: 'ITQ-5024', category: 'maintenance', subAr: 'صيانة كهرباء طارئة', subEn: 'Emergency electrical repair',
         client: 'م. كريم طارق', phone: '01012345678', city: 'السويس - حي فيصل', urgency: 'fast',
+        lat: 29.96412, lng: 32.54987,
         desc: 'انقطاع مفاجئ في لوحة المفاتيح الرئيسية للشقة.', status: 'in_progress',
         pro: 'م. محمود السيد', rating: null, createdAt: '2026-12-05T18:20:00' },
       { id: 'ITQ-5019', category: 'tech', subAr: 'تطوير موقع إلكتروني', subEn: 'Website development',
-        client: 'شركة النور للتوريدات', phone: '01198765432', city: 'القاهرة الجديدة', urgency: 'scheduled',
+        client: 'شركة النور للتوريدات', phone: '01198765432', city: 'القاهرة الجديدة - التجمع الخامس', urgency: 'scheduled',
+        lat: 30.00863, lng: 31.49132,
         desc: 'صفحة تعريفية سريعة لعرض منتجات الشركة.', status: 'completed',
         pro: 'أحمد حسن', rating: 5, createdAt: '2026-12-04T11:05:00' }
     ],
@@ -358,8 +407,9 @@
       { id: 'PRO-103', name: 'سارة عبد الرحمن', specialty: 'business', exp: 5, score: 92, status: 'pending' }
     ],
     trainees: [
-      { id: 'TRN-201', name: 'يوسف محمد علي', track: 'trackElecTitle', phone: '01234567890', city: 'السويس' },
-      { id: 'TRN-202', name: 'عمر خالد', track: 'trackWebTitle', phone: '01555667788', city: 'الإسماعيلية' }
+      { id: 'TRN-201', name: 'يوسف محمد علي', track: 'elec', phone: '01234567890', level: 'beginner', schedule: 'evening', status: 'training', createdAt: '2026-11-24T17:10:00' },
+      { id: 'TRN-202', name: 'عمر خالد', track: 'web', phone: '01555667788', level: 'basic', schedule: 'weekend', status: 'qualifying', createdAt: '2026-12-02T19:40:00' },
+      { id: 'TRN-203', name: 'سلمى إبراهيم', track: 'acc', phone: '01099887766', level: 'basic', schedule: 'morning', status: 'certified', createdAt: '2026-11-10T10:05:00' }
     ]
   };
 
@@ -397,6 +447,8 @@
     setPlaceholders();
     renderSubServices();
     renderQuiz();
+    renderTrackOptions();
+    syncMapLabels();
     renderDashboard();
     try { localStorage.setItem(STORAGE_LANG, lang); } catch (e) { /* ignore */ }
   }
@@ -542,6 +594,8 @@
         client: name.value.trim(),
         phone: phone.value.trim(),
         city: city.value.trim(),
+        lat: mapPicker.lat,
+        lng: mapPicker.lng,
         urgency: $('#req-urgency').value,
         desc: desc.value.trim(),
         status: 'assigned',
@@ -736,6 +790,7 @@
             '</div>' +
             '<h3 class="mt-2 text-base font-extrabold text-ink">' + esc(service) + '</h3>' +
             '<p class="mt-1 text-xs font-semibold text-ink-400">' + esc(req.client) + ' · ' + esc(req.city) + ' · ' + esc(catName(req.category)) + '</p>' +
+            locBlock(req) +
           '</div>' +
           '<div class="flex items-center gap-2">' + action + '</div>' +
         '</div>' +
@@ -773,7 +828,7 @@
           : '<span class="text-[11px] font-bold text-emerald-600">' + esc(t('statusCompleted')) + '</span>';
         return '<tr class="border-t border-ink-100">' +
           '<td class="px-4 py-3 font-mono text-xs font-bold text-indigo-600">' + esc(r.id) + '</td>' +
-          '<td class="px-4 py-3"><div class="text-sm font-bold text-ink">' + esc(r.client) + '</div><div class="text-[11px] text-ink-400">' + esc(r.city) + '</div></td>' +
+          '<td class="px-4 py-3"><div class="text-sm font-bold text-ink">' + esc(r.client) + '</div><div class="text-[11px] text-ink-400">' + esc(r.city) + '</div>' + locBadge(r) + '</td>' +
           '<td class="px-4 py-3 text-xs text-ink-600">' + esc(lang === 'ar' ? r.subAr : r.subEn) + '</td>' +
           '<td class="px-4 py-3 text-xs font-semibold text-ink-600">' + esc(r.pro) + '</td>' +
           '<td class="px-4 py-3">' + statusBadge(r.status) + '</td>' +
@@ -797,16 +852,18 @@
       }).join('');
       tableBody = tableHead([t('thName'), t('thSpecialty'), t('thExp'), t('thScore'), t('thStatus')]) + '<tbody>' + tableBody + '</tbody>';
     } else {
-      tableBody = state.trainees.map(function (tr) {
+      tableBody = state.trainees.length ? state.trainees.map(function (tr) {
         return '<tr class="border-t border-ink-100">' +
           '<td class="px-4 py-3 font-mono text-xs font-bold text-cyan-700">' + esc(tr.id) + '</td>' +
-          '<td class="px-4 py-3 text-sm font-bold text-ink">' + esc(tr.name) + '</td>' +
-          '<td class="px-4 py-3 text-xs text-ink-600">' + esc(t(tr.track)) + '</td>' +
-          '<td class="px-4 py-3 text-xs text-ink-600">' + esc(tr.city) + '</td>' +
-          '<td class="px-4 py-3 font-mono text-xs text-ink-500">' + esc(tr.phone) + '</td>' +
+          '<td class="px-4 py-3"><div class="text-sm font-bold text-ink">' + esc(tr.name) + '</div>' +
+            '<div class="font-mono text-[11px] font-normal text-ink-400">' + esc(tr.phone) + '</div></td>' +
+          '<td class="px-4 py-3 text-xs text-ink-600">' + esc(trackName(tr.track)) + '</td>' +
+          '<td class="px-4 py-3 text-xs text-ink-600">' + esc(levelLabel(tr.level)) + '</td>' +
+          '<td class="px-4 py-3 text-xs text-ink-600">' + esc(scheduleLabel(tr.schedule)) + '</td>' +
+          '<td class="px-4 py-3">' + traineeBadge(tr.status) + '</td>' +
           '</tr>';
-      }).join('');
-      tableBody = tableHead([t('thId'), t('thName'), t('thTrack'), t('thCity'), t('thPhone')]) + '<tbody>' + tableBody + '</tbody>';
+      }).join('') : '<tr><td colspan="6" class="px-4 py-8 text-center text-xs text-ink-400">' + esc(t('emptyRequests')) + '</td></tr>';
+      tableBody = tableHead([t('thId'), t('thName'), t('thTrack'), t('thLevel'), t('thSchedule'), t('thStatus')]) + '<tbody>' + tableBody + '</tbody>';
     }
 
     return '<div class="grid grid-cols-2 gap-3 lg:grid-cols-4">' +
@@ -928,6 +985,311 @@
     });
   }
 
+
+  /* ---------------- training registration ---------------- */
+  var TRACKS = { elec: 'trackElecTitle', mech: 'trackMechTitle', web: 'trackWebTitle', acc: 'trackAccTitle' };
+  var TRACK_ORDER = ['elec', 'mech', 'web', 'acc'];
+  var SCHEDULE_KEY = { morning: 'schedMorning', evening: 'schedEvening', weekend: 'schedWeekend', flex: 'schedFlex' };
+  var TRAINEE_STATUS = {
+    qualifying: { key: 'traineeQualifying', style: 'bg-amber-50 text-amber-700' },
+    training: { key: 'traineeTraining', style: 'bg-sky-50 text-sky-700' },
+    certified: { key: 'traineeCertified', style: 'bg-emerald-50 text-emerald-700' }
+  };
+
+  function trackName(id) { return TRACKS[id] ? t(TRACKS[id]) : String(id || '—'); }
+  function levelLabel(v) { return t(v === 'basic' ? 'lvlBasic' : 'lvlBeginner'); }
+  function scheduleLabel(v) { return t(SCHEDULE_KEY[v] || 'schedFlex'); }
+  function traineeBadge(status) {
+    var cfg = TRAINEE_STATUS[status] || TRAINEE_STATUS.qualifying;
+    return '<span class="inline-flex items-center rounded-full px-2.5 py-1 text-[11px] font-bold ' + cfg.style + '">' + esc(t(cfg.key)) + '</span>';
+  }
+
+  function renderTrackOptions() {
+    var sel = $('#tr-track');
+    if (!sel) return;
+    var prev = sel.value;
+    sel.innerHTML = TRACK_ORDER.map(function (id) {
+      return '<option value="' + id + '">' + esc(trackName(id)) + '</option>';
+    }).join('');
+    if (prev && TRACKS[prev]) sel.value = prev;
+  }
+
+  function openTraining(trackId) {
+    var modal = $('#training-modal');
+    if (!modal) return;
+    renderTrackOptions();
+    var sel = $('#tr-track');
+    if (sel && TRACKS[trackId]) sel.value = trackId;
+    var fields = $('#training-form-fields');
+    var success = $('#training-success');
+    var err = $('#training-error');
+    if (fields) fields.classList.remove('hidden');
+    if (success) success.classList.add('hidden');
+    if (err) { err.hidden = true; err.textContent = ''; }
+    var name = $('#tr-name');
+    if (name) { name.value = ''; name.classList.remove('has-error'); }
+    var phone = $('#tr-phone');
+    if (phone) { phone.value = ''; phone.classList.remove('has-error'); }
+    var lvl = $('#tr-level'); if (lvl) lvl.value = 'beginner';
+    var sch = $('#tr-schedule'); if (sch) sch.value = 'morning';
+    modal.removeAttribute('hidden');
+    setTimeout(function () { if (name) name.focus(); }, 60);
+  }
+
+  function closeTraining() {
+    var modal = $('#training-modal');
+    if (modal) modal.setAttribute('hidden', '');
+  }
+
+  function initTraining() {
+    renderTrackOptions();
+
+    document.addEventListener('click', function (event) {
+      var el = event.target;
+      if (!el || !el.closest) return;
+      var trigger = el.closest('[data-train]');
+      if (trigger) { event.preventDefault(); openTraining(trigger.getAttribute('data-train')); return; }
+      if (el.closest('[data-close-training]')) closeTraining();
+    });
+
+    var modal = $('#training-modal');
+    if (modal) modal.addEventListener('click', function (event) { if (event.target === modal) closeTraining(); });
+    document.addEventListener('keydown', function (event) { if (event.key === 'Escape') closeTraining(); });
+
+    var form = $('#training-form');
+    if (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var name = $('#tr-name');
+        var phone = $('#tr-phone');
+        var err = $('#training-error');
+        if (!name || !phone) return;
+        name.classList.remove('has-error');
+        phone.classList.remove('has-error');
+        if (err) err.hidden = true;
+        var nameVal = name.value.trim();
+        var phoneVal = phone.value.trim();
+        if (!nameVal || !phoneVal) {
+          if (!nameVal) name.classList.add('has-error');
+          if (!phoneVal) phone.classList.add('has-error');
+          if (err) { err.textContent = t('errRequired'); err.hidden = false; }
+          (!nameVal ? name : phone).focus();
+          return;
+        }
+        if (!/^01\d{9}$/.test(phoneVal)) {
+          phone.classList.add('has-error');
+          if (err) { err.textContent = t('errPhone'); err.hidden = false; }
+          phone.focus();
+          return;
+        }
+        var trackSel = $('#tr-track');
+        var lvlSel = $('#tr-level');
+        var schSel = $('#tr-schedule');
+        var rec = {
+          id: 'TRN-' + Math.floor(300 + Math.random() * 600),
+          name: nameVal,
+          phone: phoneVal,
+          track: trackSel && TRACKS[trackSel.value] ? trackSel.value : 'elec',
+          level: lvlSel ? lvlSel.value : 'beginner',
+          schedule: schSel ? schSel.value : 'morning',
+          status: 'qualifying',
+          createdAt: new Date().toISOString()
+        };
+        state.trainees.unshift(rec);
+        saveState();
+        var code = $('#training-code');
+        if (code) code.textContent = rec.id;
+        var fields = $('#training-form-fields');
+        var success = $('#training-success');
+        if (fields) fields.classList.add('hidden');
+        if (success) success.classList.remove('hidden');
+        renderDashboard();
+        showToast(t('toastTraining'));
+      });
+    }
+
+    var go = $('#training-go-dash');
+    if (go) go.addEventListener('click', function () {
+      dashMode = 'admin';
+      dashTab = 'trainees';
+      $$('[data-mode]').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-mode') === 'admin'); });
+      closeTraining();
+      renderDashboard();
+    });
+  }
+
+  /* ---------------- map picker ---------------- */
+  var mapPicker = { map: null, marker: null, lat: null, lng: null, seq: 0, timer: null };
+  var MAP_DEFAULT = [29.9668, 32.5498];
+
+  function setMapStatus(key) {
+    var el = $('#map-status');
+    if (el) el.textContent = key ? t(key) : '';
+  }
+
+  function paintCoords() {
+    var badge = $('#map-coords');
+    var clear = $('#map-clear');
+    if (!badge) return;
+    if (mapPicker.lat == null) {
+      badge.textContent = t('mapNone');
+      badge.setAttribute('data-empty', '1');
+      if (clear) clear.hidden = true;
+      return;
+    }
+    badge.textContent = mapPicker.lat.toFixed(5) + ', ' + mapPicker.lng.toFixed(5);
+    badge.removeAttribute('data-empty');
+    if (clear) clear.hidden = false;
+  }
+
+  function syncMapLabels() {
+    paintCoords();
+    setMapStatus('');
+  }
+
+  function shortenAddress(addr) {
+    var parts = String(addr || '').split(',').map(function (p) { return p.trim(); }).filter(Boolean);
+    return parts.slice(0, 3).join(lang === 'ar' ? '، ' : ', ');
+  }
+
+  function reverseGeocode(lat, lng) {
+    mapPicker.seq += 1;
+    var seq = mapPicker.seq;
+    var fallback = lat.toFixed(5) + ', ' + lng.toFixed(5);
+    setMapStatus('mapLocating');
+    var apply = function (text, statusKey) {
+      if (seq !== mapPicker.seq) return;
+      var city = $('#req-city');
+      if (city && text) city.value = text;
+      setMapStatus(statusKey);
+    };
+    if (typeof fetch !== 'function') { apply(fallback, 'mapCoordsOnly'); return; }
+    var url = 'https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=' +
+      lat.toFixed(6) + '&lon=' + lng.toFixed(6) + '&accept-language=' + (lang === 'ar' ? 'ar' : 'en');
+    fetch(url, { headers: { Accept: 'application/json' } })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        var name = data && data.display_name ? shortenAddress(data.display_name) : '';
+        if (name) apply(name, 'mapAddressSet');
+        else apply(fallback, 'mapCoordsOnly');
+      })
+      .catch(function () { apply(fallback, 'mapCoordsOnly'); });
+  }
+
+  function setPin(lat, lng, opts) {
+    var map = mapPicker.map;
+    if (!map) return;
+    var options = opts || {};
+    mapPicker.lat = lat;
+    mapPicker.lng = lng;
+    if (!mapPicker.marker) {
+      var pinIcon = L.icon({
+        iconUrl: 'assets/vendor/leaflet/images/marker-icon.png',
+        iconRetinaUrl: 'assets/vendor/leaflet/images/marker-icon-2x.png',
+        shadowUrl: 'assets/vendor/leaflet/images/marker-shadow.png',
+        iconSize: [25, 41], iconAnchor: [12, 41], popupAnchor: [1, -34], shadowSize: [41, 41]
+      });
+      mapPicker.marker = L.marker([lat, lng], { draggable: true, icon: pinIcon }).addTo(map);
+      mapPicker.marker.on('dragend', function () {
+        var p = mapPicker.marker.getLatLng();
+        setPin(p.lat, p.lng, { reverse: true, pan: false });
+      });
+    } else {
+      mapPicker.marker.setLatLng([lat, lng]);
+    }
+    if (options.pan !== false) map.setView([lat, lng], Math.max(map.getZoom(), 14));
+    paintCoords();
+    if (options.reverse !== false) {
+      clearTimeout(mapPicker.timer);
+      mapPicker.timer = setTimeout(function () { reverseGeocode(lat, lng); }, 700);
+    }
+  }
+
+  function clearPin() {
+    if (mapPicker.marker && mapPicker.map) mapPicker.map.removeLayer(mapPicker.marker);
+    mapPicker.marker = null;
+    mapPicker.lat = null;
+    mapPicker.lng = null;
+    mapPicker.seq += 1;
+    clearTimeout(mapPicker.timer);
+    paintCoords();
+    setMapStatus('');
+  }
+
+  function initMapPicker() {
+    paintCoords();
+    var el = $('#pick-map');
+    if (!el || typeof L === 'undefined') { setMapStatus('mapUnsupported'); return; }
+    var map = L.map(el, { scrollWheelZoom: false, zoomControl: true }).setView(MAP_DEFAULT, 11);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+    }).addTo(map);
+    mapPicker.map = map;
+    map.on('click', function (e) { setPin(e.latlng.lat, e.latlng.lng, { reverse: true, pan: false }); });
+
+    var geo = $('#geo-btn');
+    if (geo) {
+      geo.addEventListener('click', function () {
+        if (!navigator.geolocation) { setMapStatus('mapUnsupported'); return; }
+        setMapStatus('mapLocating');
+        navigator.geolocation.getCurrentPosition(function (pos) {
+          setPin(pos.coords.latitude, pos.coords.longitude, { reverse: true, pan: true });
+        }, function (error) {
+          setMapStatus(error && error.code === 1 ? 'mapGeoDenied' : 'mapGeoFailed');
+        }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+      });
+    }
+
+    var clear = $('#map-clear');
+    if (clear) clear.addEventListener('click', clearPin);
+
+    var again = $('#request-again');
+    if (again) {
+      again.addEventListener('click', function () {
+        clearPin();
+        map.setView(MAP_DEFAULT, 11);
+        setTimeout(function () { map.invalidateSize(); }, 60);
+      });
+    }
+
+    setTimeout(function () { map.invalidateSize(); }, 250);
+    window.addEventListener('resize', function () { map.invalidateSize(); });
+  }
+
+  /* ---------------- dashboard location ---------------- */
+  function tileUrl(lat, lng, z) {
+    var n = Math.pow(2, z);
+    var x = Math.floor((lng + 180) / 360 * n);
+    var rad = lat * Math.PI / 180;
+    var y = Math.floor((1 - Math.log(Math.tan(rad) + 1 / Math.cos(rad)) / Math.PI) / 2 * n);
+    return 'https://tile.openstreetmap.org/' + z + '/' + x + '/' + y + '.png';
+  }
+  function osmLink(lat, lng) {
+    return 'https://www.openstreetmap.org/?mlat=' + lat + '&mlon=' + lng + '#map=16/' + lat + '/' + lng;
+  }
+  function hasLoc(r) { return r && typeof r.lat === 'number' && typeof r.lng === 'number' && isFinite(r.lat) && isFinite(r.lng); }
+  function coordBadge(r) {
+    if (!hasLoc(r)) return '';
+    return '<span class="coord-badge" dir="ltr">' + r.lat.toFixed(5) + ', ' + r.lng.toFixed(5) + '</span>';
+  }
+  function locBadge(r) {
+    if (!hasLoc(r)) return '';
+    return '<a href="' + osmLink(r.lat, r.lng) + '" target="_blank" rel="noopener" class="mt-1 inline-flex">' + coordBadge(r) + '</a>';
+  }
+  function locBlock(r) {
+    if (!hasLoc(r)) return '';
+    var link = osmLink(r.lat, r.lng);
+    return '<div class="mt-4 flex flex-wrap items-center gap-3 rounded-2xl border border-ink-100 bg-ink-50/70 p-2">' +
+      '<a href="' + link + '" target="_blank" rel="noopener" class="map-thumb w-28 shrink-0" style="background-image:url(' + tileUrl(r.lat, r.lng, 15) + ')" aria-label="OpenStreetMap"></a>' +
+      '<div class="flex flex-col gap-1">' +
+        '<span class="text-[10px] font-bold uppercase tracking-wide text-ink-400">' + esc(t('mapLocation')) + '</span>' +
+        coordBadge(r) +
+        '<a href="' + link + '" target="_blank" rel="noopener" class="text-[11px] font-bold text-indigo-600 hover:underline">' + esc(t('mapOpen')) + '</a>' +
+      '</div>' +
+    '</div>';
+  }
+
   /* ---------------- init ---------------- */
   function init() {
     var saved = null;
@@ -945,6 +1307,8 @@
     initHeader();
     initReveal();
     initRequestForm();
+    initTraining();
+    initMapPicker();
     initJoinForm();
     initDashboardControls();
 
