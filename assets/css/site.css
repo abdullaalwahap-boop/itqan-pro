@@ -192,3 +192,8 @@ html[lang="en"] body{font-family:'Outfit','Alexandria',system-ui,-apple-system,'
   .reveal{opacity:1;transform:none;transition:none}
   .btn-primary:hover,.card-hover:hover,.track-card:hover{transform:none}
 }
+
+/* hidden utility must beat component display rules */
+.btn-primary.hidden,.btn-secondary.hidden,.btn-ghost.hidden{display:none}
+@media(min-width:640px){.btn-primary.sm\:inline-flex{display:inline-flex}}
+html,body{overflow-x:hidden}
