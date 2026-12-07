@@ -341,6 +341,75 @@
     Object.keys(EXTRA_I18N[l]).forEach(function (k) { I18N[l][k] = EXTRA_I18N[l][k]; });
   });
 
+
+  var CHAT_I18N = {
+    ar: {
+      themeToDark: 'تفعيل الوضع الليلي', themeToLight: 'تفعيل الوضع النهاري',
+      chatTitle: 'مساعد إتقان', chatSubtitle: 'ردود فورية • نسخة تجريبية',
+      chatOpen: 'افتح مساعد إتقان', chatClose: 'إغلاق المساعد', chatSend: 'إرسال',
+      chatPlaceholder: 'اكتب سؤالك…',
+      chatGreeting: 'أهلًا بيك في إتقان. أقدر أساعدك في تشخيص عطل وترشيح الخدمة المناسبة، أو اختيار مسار تدريب ينتهي بالتشغيل، أو الرد على أي سؤال عن آلية العمل والأسعار.',
+      chatReplyElec: 'ده تخصص الصيانة المنزلية. الخدمة المناسبة: «صيانة كهرباء طارئة». بنعيّن أقرب فني معتمد ومتوسط الرد 15 دقيقة. تحب أجهزلك الطلب؟',
+      chatReplyPlumb: 'ده تخصص الصيانة المنزلية. الخدمة المناسبة: «إصلاح تسريب سباكة». السعر بيظهر واضح قبل بدء التنفيذ. تحب أجهزلك الطلب؟',
+      chatReplyAc: 'ده تخصص الصيانة المنزلية. الخدمة المناسبة: «صيانة وشحن تكييف»، وبنرشح فني تكييف معتمد حسب منطقتك. تحب أجهزلك الطلب؟',
+      chatReplyAppliance: 'ده تخصص الصيانة المنزلية. الخدمة المناسبة: «فحص وصيانة أجهزة منزلية». تحب أجهزلك الطلب؟',
+      chatReplyWeb: 'ده تخصص البرمجة والتقنية. الخدمة المناسبة: «تطوير موقع إلكتروني». كل محترف بيعدّي اختبار مهارة قبل أي شغل، والمشروع بيتقسّم لمراحل واضحة. تحب أجهزلك الطلب؟',
+      chatReplyAcc: 'ده تخصص المحاسبة والأعمال. الخدمة المناسبة: «إمساك دفاتر ومحاسبة شهرية». تحب أجهزلك الطلب؟',
+      chatReplyPrice: 'السعر بيتحدد حسب نوع الخدمة ودرجة الاستعجال، وبيظهر ليك واضح قبل ما الشغل يبدأ — مفيش أي مبلغ مفاجئ بعد الانتهاء. قلتلي نوع المشكلة وأنا أرشحلك الخدمة المناسبة.',
+      chatReplyHow: 'إتقان بيشتغل في 4 خطوات: 1) تختار التخصص وتوصف الطلب، 2) بنعيّن أقرب محترف معتمد، 3) بتتابع المراحل بكود الطلب من لوحة المتابعة، 4) بعد التسليم بتقيّم الخدمة.',
+      chatReplyVetting: 'كل محترف بيعدّي 3 مراحل قبل ما يشتغل: التحقق من الهوية، اختبار مهارة عملي، ومراجعة أعمال سابقة. اللي مابيعدّيش الاختبار مابيدخلش الفريق.',
+      chatReplyTrain: 'عندنا 4 مسارات تنتهي بالتشغيل: الكهرباء، التكييف والتبريد، تطوير الويب، والمحاسبة العملية. مستواك إيه دلوقتي؟',
+      chatRecElec: 'أنسب مسار ليك: «تأسيس وصيانة الكهرباء» — 6 أسابيع أغلبها عملي، وبعد التقييم بتتأهل لفريق الصيانة. تحب أحجزلك مقعد؟',
+      chatRecMech: 'أنسب مسار ليك: «صيانة التكييف والتبريد» — 8 أسابيع ورش ميدانية، والأكثر طلبًا في السوق. تحب أحجزلك مقعد؟',
+      chatRecWeb: 'أنسب مسار ليك: «تطوير تطبيقات الويب» — 10 أسابيع بمشاريع حقيقية، وتقدر تبدأ من الصفر وانت شغال أونلاين. تحب أحجزلك مقعد؟',
+      chatRecAcc: 'أنسب مسار ليك: «المحاسبة العملية» — 6 أسابيع تطبيق مباشر، مناسبة لخريجي التجارة. تحب أحجزلك مقعد؟',
+      chatReplyUrgent: 'لو الحالة طارئة، اكتب الطلب واختار «عاجل (خلال ساعات)» — فريق التشغيل بيتحرك فورًا.',
+      chatReplyThanks: 'تحت أمرك في أي وقت. لو حبيت تحجز خدمة أو مقعد تدريبي أنا معاك.',
+      chatReplyFallback: 'مش متأكد إني فهمت قصدك بالظبط. اكتبلي نوع المشكلة (كهرباء، سباكة، تكييف، موقع/تطبيق، محاسبة) أو اختار من الاقتراحات تحت.',
+      chatFillRequest: 'املأ طلب الخدمة', chatBookSeat: 'احجز مقعد تدريبي',
+      chatPrefillDesc: 'محتاج مساعدة في: ',
+      chatToastPrefill: 'جهزنا لك الطلب — كمّل بياناتك وأرسله',
+      chipElec: 'عندي عطل كهرباء', chipPlumb: 'تسريب سباكة', chipAc: 'التكييف مش بيبرد',
+      chipWeb: 'محتاج موقع إلكتروني', chipAcc: 'محتاج محاسبة', chipTrain: 'عايز أتدرب',
+      chipPrice: 'الأسعار إزاي؟', chipVetting: 'إزاي بتفحصوا المحترفين؟',
+      chipBeginner: 'مبتدئ من الصفر', chipBasic: 'عندي خلفية بسيطة'
+    },
+    en: {
+      themeToDark: 'Switch to dark mode', themeToLight: 'Switch to light mode',
+      chatTitle: 'Itqan assistant', chatSubtitle: 'Instant answers • demo build',
+      chatOpen: 'Open the Itqan assistant', chatClose: 'Close the assistant', chatSend: 'Send',
+      chatPlaceholder: 'Type your question…',
+      chatGreeting: 'Welcome to Itqan. I can help you diagnose a problem and pick the right service, choose a train-to-hire track, or answer questions about how we work and what it costs.',
+      chatReplyElec: 'That is a home maintenance job. Best fit: "Emergency electrical repair". We assign the nearest vetted technician and the average response is 15 minutes. Shall I set the request up for you?',
+      chatReplyPlumb: 'That is a home maintenance job. Best fit: "Plumbing leak fix". The price is shown clearly before work starts. Shall I set the request up?',
+      chatReplyAc: 'That is a home maintenance job. Best fit: "AC maintenance and refill", matched with a vetted AC technician in your area. Shall I set the request up?',
+      chatReplyAppliance: 'That is a home maintenance job. Best fit: "Home appliance repair". Shall I set the request up?',
+      chatReplyWeb: 'That is a software and IT job. Best fit: "Website development". Every pro passes a practical skill test first, and the work is split into clear stages. Shall I set the request up?',
+      chatReplyAcc: 'That is an accounting and business job. Best fit: "Monthly bookkeeping". Shall I set the request up?',
+      chatReplyPrice: 'The price depends on the service and the urgency, and you see it clearly before work starts — no surprise charge at the end. Tell me the problem and I will suggest the right service.',
+      chatReplyHow: 'Itqan runs in four steps: 1) pick a vertical and describe the job, 2) we assign the nearest vetted pro, 3) you follow every stage with your request code in the dashboard, 4) you rate the service after delivery.',
+      chatReplyVetting: 'Every pro clears three checks before any job: ID verification, a practical skill test, and a review of past work. Failing the test means no place on the team.',
+      chatReplyTrain: 'We run four train-to-hire tracks: electrical, AC and refrigeration, web development, and practical accounting. What is your current level?',
+      chatRecElec: 'Best fit for you: "Electrical installation and repair" — 6 weeks, mostly hands-on, and you qualify for the maintenance team after the assessment. Shall I book a seat?',
+      chatRecMech: 'Best fit for you: "AC and refrigeration maintenance" — 8 weeks of field workshops, and the most in-demand track. Shall I book a seat?',
+      chatRecWeb: 'Best fit for you: "Web application development" — 10 weeks of real projects, you can start from scratch and work online. Shall I book a seat?',
+      chatRecAcc: 'Best fit for you: "Practical accounting" — 6 weeks of applied work, built for business graduates. Shall I book a seat?',
+      chatReplyUrgent: 'If it is an emergency, submit the request and pick "Urgent (within hours)" — operations move on it right away.',
+      chatReplyThanks: 'Any time. If you want to book a service or a training seat, I am here.',
+      chatReplyFallback: 'I did not quite catch that. Tell me the kind of problem (electrical, plumbing, AC, website/app, accounting) or pick one of the suggestions below.',
+      chatFillRequest: 'Fill the service request', chatBookSeat: 'Book a training seat',
+      chatPrefillDesc: 'I need help with: ',
+      chatToastPrefill: 'Request prepared — complete your details and send it',
+      chipElec: 'Electrical fault', chipPlumb: 'Plumbing leak', chipAc: 'AC not cooling',
+      chipWeb: 'I need a website', chipAcc: 'I need accounting', chipTrain: 'I want training',
+      chipPrice: 'How is pricing set?', chipVetting: 'How do you vet pros?',
+      chipBeginner: 'Starting from scratch', chipBasic: 'I have some basics'
+    }
+  };
+  Object.keys(CHAT_I18N).forEach(function (l) {
+    Object.keys(CHAT_I18N[l]).forEach(function (k) { I18N[l][k] = CHAT_I18N[l][k]; });
+  });
+
   var lang = 'ar';
   function t(key) {
     var dict = I18N[lang] || I18N.ar;
@@ -450,11 +519,16 @@
     renderTrackOptions();
     syncMapLabels();
     renderDashboard();
+    renderChat();
+    updateThemeLabel();
+    $$('[data-i18n-aria]').forEach(function (el) {
+      el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
+    });
     try { localStorage.setItem(STORAGE_LANG, lang); } catch (e) { /* ignore */ }
   }
 
   function setPlaceholders() {
-    var map = { 'req-name': 'phName', 'req-phone': 'phPhone', 'req-city': 'phCity', 'req-desc': 'phDesc', 'rating-comment': 'phComment' };
+    var map = { 'req-name': 'phName', 'req-phone': 'phPhone', 'req-city': 'phCity', 'req-desc': 'phDesc', 'rating-comment': 'phComment', 'ai-input': 'chatPlaceholder' };
     Object.keys(map).forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.setAttribute('placeholder', t(map[id]));
@@ -1290,6 +1364,299 @@
     '</div>';
   }
 
+
+  /* ---------------- theme ---------------- */
+  function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  }
+
+  function updateThemeLabel() {
+    var btn = $('#theme-toggle');
+    if (!btn) return;
+    var dark = currentTheme() === 'dark';
+    var label = t(dark ? 'themeToLight' : 'themeToDark');
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('title', label);
+  }
+
+  function applyTheme(mode, persist) {
+    var next = mode === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    if (persist) { try { localStorage.setItem('itqan_theme', next); } catch (e) { /* ignore */ } }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#0b1120' : '#ffffff');
+    updateThemeLabel();
+  }
+
+  function initTheme() {
+    applyTheme(currentTheme(), false);
+    var btn = $('#theme-toggle');
+    if (btn) {
+      btn.addEventListener('click', function () {
+        applyTheme(currentTheme() === 'dark' ? 'light' : 'dark', true);
+      });
+    }
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      var onChange = function (event) {
+        var saved = null;
+        try { saved = localStorage.getItem('itqan_theme'); } catch (e) { /* ignore */ }
+        if (!saved) applyTheme(event.matches ? 'dark' : 'light', false);
+      };
+      if (mq.addEventListener) mq.addEventListener('change', onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
+  }
+
+  /* ---------------- assistant ---------------- */
+  /* To use a real model later: point AI_CONFIG.endpoint at your own serverless proxy
+     that holds the Gemini key (never ship a key in the page) and set enabled to true.
+     Request:  POST { message, lang, history: [{role, text}] }
+     Response: { reply: string, chips?: string[], action?: { type: 'request', category, sub }
+                                                          | { type: 'training', track } }
+     Until then every answer comes from the local intent engine below, so the demo
+     works with no backend and no API key. */
+  var AI_CONFIG = { endpoint: '', enabled: false, timeoutMs: 12000 };
+
+  var CHAT_INTENTS = [
+    { id: 'train', keys: ['تدريب', 'اتدرب', 'أتدرب', 'دورة', 'كورس', 'مسار', 'متدرب', 'training', 'course', 'learn', 'trainee', 'track'],
+      reply: 'chatReplyTrain', chips: ['chipBeginner', 'chipBasic'] },
+    { id: 'elec', keys: ['كهرب', 'لمبة', 'لوحة', 'قاطع', 'electric', 'wiring'],
+      reply: 'chatReplyElec', action: { type: 'request', category: 'maintenance', sub: 0 } },
+    { id: 'plumb', keys: ['سباك', 'تسريب', 'ماسورة', 'حمام', 'plumb', 'leak', 'pipe'],
+      reply: 'chatReplyPlumb', action: { type: 'request', category: 'maintenance', sub: 1 } },
+    { id: 'ac', keys: ['تكييف', 'مكيف', 'تبريد', 'a/c', 'air con', 'hvac', 'ac not'],
+      reply: 'chatReplyAc', action: { type: 'request', category: 'maintenance', sub: 2 } },
+    { id: 'appliance', keys: ['غسالة', 'ثلاجة', 'بوتاجاز', 'سخان', 'appliance', 'fridge', 'washer'],
+      reply: 'chatReplyAppliance', action: { type: 'request', category: 'maintenance', sub: 3 } },
+    { id: 'web', keys: ['موقع', 'تطبيق', 'برمج', 'كود', 'سيرفر', 'قاعدة بيانات', 'website', 'web', 'app ', 'code', 'database', 'landing'],
+      reply: 'chatReplyWeb', action: { type: 'request', category: 'tech', sub: 0 } },
+    { id: 'acc', keys: ['محاسب', 'حسابات', 'ضرائب', 'دفاتر', 'تقارير مالية', 'account', 'tax', 'bookkeep', 'invoice'],
+      reply: 'chatReplyAcc', action: { type: 'request', category: 'business', sub: 0 } },
+    { id: 'price', keys: ['سعر', 'أسعار', 'تكلفة', 'كام', 'price', 'cost', 'how much'],
+      reply: 'chatReplyPrice' },
+    { id: 'vetting', keys: ['فحص', 'معتمد', 'كفاءة', 'ضمان', 'ثقة', 'vet', 'trust', 'verify', 'quality'],
+      reply: 'chatReplyVetting' },
+    { id: 'how', keys: ['إزاي', 'ازاي', 'كيف', 'طريقة', 'بتشتغلوا', 'how'],
+      reply: 'chatReplyHow' },
+    { id: 'urgent', keys: ['طارئ', 'عاجل', 'بسرعة', 'urgent', 'emergency'],
+      reply: 'chatReplyUrgent' },
+    { id: 'thanks', keys: ['شكرا', 'شكرًا', 'تسلم', 'thanks', 'thank'],
+      reply: 'chatReplyThanks' },
+    { id: 'greet', keys: ['سلام', 'اهلا', 'أهلا', 'هاي', 'hi ', 'hello', 'مرحبا'],
+      reply: 'chatGreeting' }
+  ];
+  var CHAT_DEFAULT_CHIPS = ['chipElec', 'chipWeb', 'chipTrain', 'chipPrice'];
+
+  var chatState = { messages: [], chips: [], awaitingLevel: false, typing: false };
+
+  function normalizeText(value) {
+    return String(value || '').toLowerCase()
+      .replace(/[\u064B-\u065F\u0670]/g, '')
+      .replace(/[إأآ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه');
+  }
+
+  function detectTrack(text) {
+    var n = normalizeText(text);
+    if (n.indexOf(normalizeText('كهرب')) > -1) return { id: 'elec', key: 'chatRecElec' };
+    if (n.indexOf(normalizeText('تكييف')) > -1 || n.indexOf(normalizeText('تبريد')) > -1) return { id: 'mech', key: 'chatRecMech' };
+    if (n.indexOf(normalizeText('محاسب')) > -1) return { id: 'acc', key: 'chatRecAcc' };
+    if (n.indexOf(normalizeText('موقع')) > -1 || n.indexOf(normalizeText('برمج')) > -1 || n.indexOf('web') > -1) return { id: 'web', key: 'chatRecWeb' };
+    return { id: 'web', key: 'chatRecWeb' };
+  }
+
+  function localReply(text) {
+    var n = normalizeText(text);
+    if (chatState.awaitingLevel) {
+      chatState.awaitingLevel = false;
+      var track = detectTrack(text);
+      return { key: track.key, chips: [], action: { type: 'training', track: track.id } };
+    }
+    var best = null;
+    var bestScore = 0;
+    CHAT_INTENTS.forEach(function (intent) {
+      var score = 0;
+      intent.keys.forEach(function (k) { if (n.indexOf(normalizeText(k)) > -1) score += 1; });
+      if (score > bestScore) { bestScore = score; best = intent; }
+    });
+    if (!best) return { key: 'chatReplyFallback', chips: CHAT_DEFAULT_CHIPS };
+    if (best.id === 'train') chatState.awaitingLevel = true;
+    return { key: best.reply, chips: best.chips || CHAT_DEFAULT_CHIPS, action: best.action || null };
+  }
+
+  function callAssistantAPI(message) {
+    if (!AI_CONFIG.enabled || !AI_CONFIG.endpoint || typeof fetch !== 'function') return Promise.resolve(null);
+    var controller = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = setTimeout(function () { if (controller) controller.abort(); }, AI_CONFIG.timeoutMs);
+    var history = chatState.messages.slice(-8).map(function (m) {
+      return { role: m.role, text: m.role === 'user' ? m.text : (m.key ? t(m.key) : m.text) };
+    });
+    return fetch(AI_CONFIG.endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: message, lang: lang, history: history }),
+      signal: controller ? controller.signal : undefined
+    }).then(function (res) { clearTimeout(timer); return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || !data.reply) return null;
+        return { text: String(data.reply), chips: data.chips || [], action: data.action || null };
+      })
+      .catch(function () { clearTimeout(timer); return null; });
+  }
+
+  function chatBody(msg) {
+    return msg.key ? t(msg.key) : esc(msg.text);
+  }
+
+  function chatActionHTML(action) {
+    if (!action) return '';
+    if (action.type === 'request') {
+      return '<div class="ai-action"><button type="button" class="ai-action-btn" data-chat-fill="' + esc(action.category) + '" data-chat-sub="' + esc(action.sub) + '">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
+        esc(t('chatFillRequest')) + '</button></div>';
+    }
+    if (action.type === 'training') {
+      return '<div class="ai-action"><button type="button" class="ai-action-btn" data-chat-train="' + esc(action.track) + '">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
+        esc(t('chatBookSeat')) + '</button></div>';
+    }
+    return '';
+  }
+
+  function renderChat() {
+    var log = $('#ai-log');
+    if (!log) return;
+    var html = chatState.messages.map(function (msg) {
+      if (msg.role === 'user') return '<div class="ai-msg user">' + esc(msg.text) + '</div>';
+      return '<div class="ai-msg bot">' + chatBody(msg) + chatActionHTML(msg.action) + '</div>';
+    }).join('');
+    if (chatState.typing) html += '<div class="ai-msg bot"><span class="ai-typing"><span></span><span></span><span></span></span></div>';
+    log.innerHTML = html;
+    log.scrollTop = log.scrollHeight;
+    renderChatChips();
+    bindChatActions();
+  }
+
+  function renderChatChips() {
+    var box = $('#ai-chips');
+    if (!box) return;
+    var keys = chatState.chips || [];
+    box.innerHTML = keys.map(function (key) {
+      return '<button type="button" class="ai-chip" data-chip="' + esc(key) + '">' + esc(t(key)) + '</button>';
+    }).join('');
+    box.hidden = keys.length === 0;
+    $$('[data-chip]', box).forEach(function (btn) {
+      btn.addEventListener('click', function () { sendChatMessage(t(btn.getAttribute('data-chip'))); });
+    });
+  }
+
+  function bindChatActions() {
+    var log = $('#ai-log');
+    if (!log) return;
+    $$('[data-chat-fill]', log).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var category = btn.getAttribute('data-chat-fill');
+        var sub = Number(btn.getAttribute('data-chat-sub')) || 0;
+        var radio = document.querySelector('input[name="category"][value="' + category + '"]');
+        if (radio) { radio.checked = true; renderSubServices(); }
+        var subSelect = $('#req-sub');
+        if (subSelect) subSelect.value = String(sub);
+        var desc = $('#req-desc');
+        if (desc && !desc.value.trim()) desc.value = t('chatPrefillDesc');
+        var section = $('#request');
+        if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        var nameInput = $('#req-name');
+        if (nameInput) setTimeout(function () { try { nameInput.focus({ preventScroll: true }); } catch (e) { nameInput.focus(); } }, 450);
+        showToast(t('chatToastPrefill'));
+        setChatOpen(false);
+      });
+    });
+    $$('[data-chat-train]', log).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var track = btn.getAttribute('data-chat-train');
+        setChatOpen(false);
+        openTraining(track);
+      });
+    });
+  }
+
+  function pushChatMessage(msg) {
+    chatState.messages.push(msg);
+  }
+
+  function sendChatMessage(raw) {
+    var text = String(raw || '').trim();
+    if (!text) return;
+    pushChatMessage({ role: 'user', text: text });
+    chatState.chips = [];
+    chatState.typing = true;
+    renderChat();
+    var finishLocal = function () {
+      var reply = localReply(text);
+      chatState.typing = false;
+      pushChatMessage({ role: 'bot', key: reply.key, action: reply.action || null });
+      chatState.chips = reply.chips || [];
+      renderChat();
+    };
+    callAssistantAPI(text).then(function (api) {
+      if (!api) { finishLocal(); return; }
+      chatState.typing = false;
+      pushChatMessage({ role: 'bot', text: api.text, action: api.action || null });
+      chatState.chips = api.chips || [];
+      renderChat();
+    });
+  }
+
+  function setChatOpen(open) {
+    var widget = $('#ai-widget');
+    var panel = $('#ai-panel');
+    var toggle = $('#ai-toggle');
+    var input = $('#ai-input');
+    if (!widget || !panel || !toggle) return;
+    if (open) {
+      panel.removeAttribute('hidden');
+      widget.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+      if (!chatState.messages.length) {
+        pushChatMessage({ role: 'bot', key: 'chatGreeting', action: null });
+        chatState.chips = CHAT_DEFAULT_CHIPS;
+      }
+      renderChat();
+      if (input) setTimeout(function () { try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); } }, 80);
+    } else {
+      panel.setAttribute('hidden', '');
+      widget.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  function initChat() {
+    var widget = $('#ai-widget');
+    var panel = $('#ai-panel');
+    var toggle = $('#ai-toggle');
+    var closeBtn = $('#ai-close');
+    var form = $('#ai-form');
+    var input = $('#ai-input');
+    if (!widget || !panel || !toggle) return;
+    toggle.addEventListener('click', function () { setChatOpen(panel.hasAttribute('hidden')); });
+    if (closeBtn) closeBtn.addEventListener('click', function () { setChatOpen(false); });
+    if (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var value = input ? input.value : '';
+        if (input) input.value = '';
+        sendChatMessage(value);
+      });
+    }
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && !panel.hasAttribute('hidden')) setChatOpen(false);
+    });
+    renderChat();
+  }
+
   /* ---------------- init ---------------- */
   function init() {
     var saved = null;
@@ -1304,6 +1671,8 @@
       langBtn.addEventListener('click', function () { applyLang(lang === 'ar' ? 'en' : 'ar'); });
     }
 
+    initTheme();
+    initChat();
     initHeader();
     initReveal();
     initRequestForm();
