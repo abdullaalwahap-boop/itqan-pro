@@ -6,6 +6,16 @@
 <title>إتقان للمحترفين — خدمات معتمدة وتأهيل ينتهي بالتشغيل</title>
 <meta name="description" content="إتقان للمحترفين: منصة تجمع فنيين ومبرمجين ومحاسبين معتمدين بعد فحص هوية واختبار مهارة، مع مسارات تدريب عملية تنتهي بالتشغيل.">
 <meta name="theme-color" content="#0b1020">
+<script>
+/* set the theme before first paint so there is no flash of the wrong mode */
+(function () {
+  try {
+    var saved = localStorage.getItem('itqan_theme');
+    var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
 <link rel="canonical" href="https://abdullaalwahap-boop.github.io/itqan-pro/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="إتقان للمحترفين | Itqan Pro">
@@ -69,6 +79,14 @@
             <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3.2 2.8 14.8 0 18-2.8-3.2-2.8-14.8 0-18z"/>
           </svg>
           <span id="lang-label">EN</span>
+        </button>
+        <button type="button" id="theme-toggle" class="btn-ghost theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-moon h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+          <svg class="icon-sun h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/>
+          </svg>
         </button>
         <a href="#request" class="btn-primary hidden sm:inline-flex">
           <span data-i18n="ctaOrder">اطلب خدمة</span>
@@ -849,6 +867,37 @@
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- AI assistant -->
+<div id="ai-widget" class="ai-widget">
+  <section id="ai-panel" class="ai-panel" hidden aria-label="Itqan assistant">
+    <div class="ai-head">
+      <span class="ai-avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1z"/></svg>
+      </span>
+      <div class="min-w-0">
+        <div class="ai-name" data-i18n="chatTitle">مساعد إتقان</div>
+        <div class="ai-sub" data-i18n="chatSubtitle">ردود فورية • نسخة تجريبية</div>
+      </div>
+      <button type="button" id="ai-close" class="icon-btn ai-close" data-i18n-aria="chatClose" aria-label="إغلاق المساعد">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-4 w-4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div id="ai-log" class="ai-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div id="ai-chips" class="ai-chips"></div>
+    <form id="ai-form" class="ai-form" autocomplete="off">
+      <input id="ai-input" class="ai-input" type="text" placeholder="اكتب سؤالك…" data-i18n-ph="chatPlaceholder" aria-label="Message">
+      <button type="submit" id="ai-send" class="ai-send" data-i18n-aria="chatSend" aria-label="إرسال">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 flip-rtl" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+      </button>
+    </form>
+  </section>
+  <button type="button" id="ai-toggle" class="ai-fab" aria-expanded="false" aria-controls="ai-panel" data-i18n-aria="chatOpen" aria-label="افتح المساعد">
+    <span class="ai-fab-dot" aria-hidden="true"></span>
+    <svg class="ai-ico-chat h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.4-.7L3 21l1.9-5A8.2 8.2 0 0 1 4 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 8 8.4z"/></svg>
+    <svg class="ai-ico-close h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</div>
 
 <script src="assets/vendor/leaflet/leaflet.js"></script>
 <script src="assets/js/app.js" defer></script>
